@@ -2,4 +2,3 @@ Flask
 pymongo
 bcrypt
 gunicorn
-gunicorn
